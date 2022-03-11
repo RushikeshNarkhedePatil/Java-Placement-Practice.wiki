@@ -14,5 +14,9 @@
  |8.char    | 2byte | Stores a single character/letter or ASCII values  |
 ### Primitive number types are divided into two groups:
 **Integer types** stores whole numbers, positive or negative (such as 123 or -456), without decimals. Valid types are **byte**, **short**, **int** and **long**. Which type you should use, depends on the numeric value.
+### Booleans
+A boolean data type is declared with the boolean keyword and can only take the values true or false
+### Characters
+The char data type is used to store a single character. The character must be surrounded by single quotes, like 'A' or 'c'
 
 **Floating point types** represents numbers with a fractional part, containing one or more decimals. There are two types: **float** and **double**.

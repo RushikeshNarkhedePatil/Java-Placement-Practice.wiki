@@ -15,7 +15,21 @@
 ### Primitive number types are divided into two groups:
 **Integer types** stores whole numbers, positive or negative (such as 123 or -456), without decimals. Valid types are **byte**, **short**, **int** and **long**. Which type you should use, depends on the numeric value.
 ## Example:-
-          [Integer Data Type Example]( https://github.com/RushikeshNarkhedePatil/Java-Placement-Practice/blob/main/Day_1_Data_Type.java)
+          `import java.util.*;
+           class Main{
+              public static void main(String args[])
+              {
+                 byte a=10;
+                 short b=100;
+                 int c=120000;
+                 long d=10000000;
+                 System.out.println("Display Numbers");   //use to display statement on screen
+                 System.out.println(a);     //extract value of a and display on screen.
+                 System.out.println(b);
+                 System.out.println(c);
+                 System.out.println(d);
+              }
+          }`
 ### Booleans
 A boolean data type is declared with the boolean keyword and can only take the values true or false
 ### Characters

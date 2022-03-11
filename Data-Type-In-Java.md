@@ -30,6 +30,32 @@
                  System.out.println(d);
               }
           }`
+## Takking User input using Scanner Class.
+   To take user input firstly create object of Scanner class and then accept user input using Scanner object.
+## Scanner Class Contain bellow method as.
+| Method Name             | Use of Method Description                                    |
+| ----------------- | ------------------------------------------------------------------ |
+|  nextShort()   |Use to accept short input from user     |
+|  nextByte()    |Use to accept byte input from user     |
+|  nextInt()    |Use to accept integer input from user     |
+|  nextLong()    |Use to accept long input from user     |
+|  nextFloat()    |Use to accept floating input from user     |
+|  nextDouble()    |Use to accept double input from user     |
+|  nextChar()    | Use to accept character input from user    |
+|  nextBoolean()    |Accept boolean input true or false     |
+## For Example
+      `import java.util.*;
+       class UserInput
+       {
+           public static void main(String args[])
+           {
+               Scanner sc=new Scanner(System.in);    //create scanner object as sc.
+               int a=sc.nextInt();     //accept user input using scanner object
+               int b=sc.nextInt();
+               int sum=a+b;        //perform addition of two number.
+               System.out.println("Addition of two number is "+sum);   //display summesion on screen. 
+           }
+       }`
 ### Booleans
 A boolean data type is declared with the boolean keyword and can only take the values true or false
 ### Characters

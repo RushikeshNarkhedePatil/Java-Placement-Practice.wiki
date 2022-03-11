@@ -1,18 +1,1 @@
-# Data Type In Java
-## In Java There are Two Types of data type.
-### 1. Premetive      2. Non _Premitive
-#Premitive Data Types
-| Data Type | Size  | Description|
-|-----------|-------|-------------|
- | 1.byte    | 1byte | Stores whole numbers from -128 to 127          |
- | 2.short   | 2byte | Stores whole numbers from -32,768 to 32,767  |
- | 3.int     | 4byte | Stores whole numbers from -2,147,483,648 to 2,147,483,647  |
- | 4.long    | 8byte | Stores whole numbers from -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807  |
- | 5.float   | 4byte | Stores fractional numbers. Sufficient for storing 6 to 7 decimal digits  |
- | 6.double  | 8byte | Stores fractional numbers. Sufficient for storing 15 decimal digits  |
- | 7.boolean | 1bit  | Stores true or false values  |
- |8.char    | 2byte | Stores a single character/letter or ASCII values  |
-### Primitive number types are divided into two groups:
-**Integer types** stores whole numbers, positive or negative (such as 123 or -456), without decimals. Valid types are **byte**, **short**, **int** and **long**. Which type you should use, depends on the numeric value.
-
-**Floating point types** represents numbers with a fractional part, containing one or more decimals. There are two types: **float** and **double**.
+# Welcome To Java Tutorial
